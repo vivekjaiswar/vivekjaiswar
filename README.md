@@ -1,8 +1,8 @@
-- 👋 Hi, I’m @vivekjaiswar
-- 👀 I’m into Full Stack Development
-- 🌱 I’m currently working as DevOps Assistant Manager with the skills in JS, React & Node
-- 💞️ I’m looking to collaborate on uncoming projects
-- 📫 You can reach me via LinkedIn, Instagram
+- Hi, I’m @vivekjaiswar
+- I’m into Full Stack Development
+- I’m currently working as a DevOps Manager with skills in JS, React, WHMCS, GCS, AWS & Node
+- I’m looking to collaborate on upcoming projects
+- You can reach me via LinkedIn, Instagram
 
 
 <!---
