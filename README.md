@@ -1,11 +1,28 @@
-- Hi, I’m @vivekjaiswar
-- I’m into Full Stack Development
-- I’m currently working as a DevOps Manager with skills in JS, React, WHMCS, GCS, AWS & Node
-- I’m looking to collaborate on upcoming projects
-- You can reach me via LinkedIn, Instagram
+# Hi, I'm Vivek Jaiswar
 
+Software Engineer focused on Full Stack Development, Cloud Infrastructure & Product Engineering.
 
-<!---
-vivekjaiswar/vivekjaiswar is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+Currently building:
+- Windows-first Cloud PC / Cloud Gaming Platform
+- SaaS & Infrastructure Products under ZennialHub Technologies
+- Full-stack web applications with scalable backend systems
+
+## Tech Stack
+- Frontend: React, Next.js, Tailwind, Qt/QML
+- Backend: Node.js, NestJS, Express
+- Infra & DevOps: Docker, Proxmox, Linux, CI/CD, AWS, GCP
+- Databases: PostgreSQL, Redis, SQLite
+- Tools & Systems: WHMCS, GitHub Actions, Cloudflare
+
+## Interests
+- Cloud Computing
+- Virtualization & Streaming Infrastructure
+- SaaS Products
+- System Design
+- Product Strategy
+
+Open to collaborating on interesting products, infrastructure systems & startup ideas.
+
+📫 Connect with me:
+- LinkedIn
+- Instagram
