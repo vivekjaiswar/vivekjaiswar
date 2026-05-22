@@ -1,28 +1,66 @@
 # Hi, I'm Vivek Jaiswar
 
-Software Engineer focused on Full Stack Development, Cloud Infrastructure & Product Engineering.
+> Building cloud infrastructure, scalable SaaS platforms, and next-gen remote computing systems.
 
-Currently building:
-- Windows-first Cloud PC / Cloud Gaming Platform
-- SaaS & Infrastructure Products under ZennialHub Technologies
-- Full-stack web applications with scalable backend systems
+Software Engineer focused on Full Stack Development, DevOps, Virtualization, and Product Engineering.
+
+---
+
+## Currently Building
+
+### Cloud PC Platform
+Linux-first cloud computing platform with virtualization, streaming infrastructure, remote sessions, billing systems, and scalable backend orchestration.
+
+### ZennialHub Technologies
+Building SaaS products, automation systems, and infrastructure-driven platforms focused on scalability and performance.
+
+---
 
 ## Tech Stack
-- Frontend: React, Next.js, Tailwind, Qt/QML
-- Backend: Node.js, NestJS, Express
-- Infra & DevOps: Docker, Proxmox, Linux, CI/CD, AWS, GCP
-- Databases: PostgreSQL, Redis, SQLite
-- Tools & Systems: WHMCS, GitHub Actions, Cloudflare
+
+### Frontend
+React • Next.js • TailwindCSS • Qt/QML
+
+### Backend
+Node.js • NestJS • Express • REST APIs
+
+### Infra & DevOps
+Docker • Linux • Proxmox • CI/CD • AWS • GCP • Cloudflare
+
+### Databases
+PostgreSQL • Redis • SQLite
+
+### Systems & Tools
+WHMCS • GitHub Actions • Virtualization • Automation
+
+---
 
 ## Interests
+
 - Cloud Computing
-- Virtualization & Streaming Infrastructure
-- SaaS Products
+- Virtualization Infrastructure
+- Streaming Systems
+- SaaS Architecture
 - System Design
 - Product Strategy
 
-Open to collaborating on interesting products, infrastructure systems & startup ideas.
+---
 
-📫 Connect with me:
+## Open To
+
+Collaborating on:
+- SaaS Products
+- Infra/DevOps Systems
+- Full Stack Applications
+- Startup & Product Engineering Projects
+
+---
+
+## Connect
+
 - LinkedIn
 - Instagram
+
+---
+
+> “Build systems. Solve real problems. Stay consistent.”
