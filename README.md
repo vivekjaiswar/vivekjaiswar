@@ -31,7 +31,7 @@ Docker • Linux • Proxmox • CI/CD • AWS • GCP • Cloudflare
 PostgreSQL • Redis • SQLite
 
 ### Systems & Tools
-WHMCS • GitHub Actions • Virtualization • Automation
+WHMCS • GitHub Actions • Harness io • Virtualization • Automation
 
 ---
 
